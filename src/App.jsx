@@ -1,14 +1,9 @@
-
-
-import ReactDOM from 'react-dom';
-import {QRCodeCanvas} from 'qrcode.react';
-
+import QrComp from "./components/QRComp";
 
 
 const App = () => {
   return(
     <div className="app-container">
-<QRCodeCanvas value="https://youtube.com" />,
       
     </div>
   );
@@ -16,4 +11,4 @@ const App = () => {
 
 
 
-export default App
+export default App;
