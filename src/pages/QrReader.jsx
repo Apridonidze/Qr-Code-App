@@ -9,7 +9,7 @@ function QrReader() {
 
   const [imgPath,setImgPath] = useState('')
   const [readerResult,setReaderResult] = useState('')
-
+  const [err, setErr] = useState('')
 
 
   
@@ -20,6 +20,14 @@ function QrReader() {
     const result = await QrScanner.scanImage(imgPath)
     setReaderResult(result)
 
+
+    if(!result) {
+      setErr('Error : Please Try Again Or Choose Different File...')
+    }else {
+      setErr('')
+    }
+
+
   }
 
   
@@ -28,7 +36,7 @@ function QrReader() {
   return (
     <div className="qr-reader-container">
       <ReaderInput imgPath={imgPath} HandleImageChange={HandleImageChange} />
-      <ReaderOutput readerResult={readerResult} />
+      <ReaderOutput readerResult={readerResult} err={err} />
     </div>
   );
 }

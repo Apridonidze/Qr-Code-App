@@ -1,7 +1,8 @@
-const ReaderOutput = ( { readerResult } ) => {
+const ReaderOutput = ( { readerResult, err } ) => {
     return(
         <div className="reader-output-container">
             {readerResult}
+            {err}
         </div>
     )
 }
