@@ -2,8 +2,6 @@ import Input from "./components/GenerateInput";
 import QrGenerator from "./pages/QrGenerator";
 import QrReader from "./pages/QrReader";
 
-import { saveSvgAsPng } from 'save-svg-as-png';
-
 
 import { useEffect, useState,useRef } from "react";
 
@@ -45,18 +43,13 @@ const App = () => {
   }
 
 
-  const downloadImg = ( ) => {
-
-    saveSvgAsPng(imgRef.current , 'qr-code.png', {scale : 12} )
-
-  }
+  
 
 
   return(
     <div className="app-container">
-      <QrGenerator qrValue={qrValue} imgRef={imgRef} />
-
-      {/* <button onClick={downloadImg}>Download</button>*/}
+      <QrGenerator setInput={setInput} input={input} qrValue={qrValue} imgRef={imgRef} handleSubmit={handleSubmit} />
+      {/* create header component that redirect user to generate || read qr */}
 
 
       <QrReader />
