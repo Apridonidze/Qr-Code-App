@@ -16,14 +16,15 @@ function QrReader() {
   const HandleImageChange = async (e) => {
     
 
-    setImgPath(e.target.files)
-    console.log(imgPath)
+    const img = await e.target.files[0]
+    setImgPath(img)
 
     const result = await QrScanner.scanImage(imgPath)
-    .then(result => {console.log(result)})
-    .catch(err => console.log(err || 'no qr'))
+    .then(result => {setReaderResult(result)})
+    .catch(err => {setErr(`Error : ${err}. Please Try Again or Select Different File` || "No Qr Code Detected" )})
 
-    setReaderResult(result)
+
+
   }
 
 
