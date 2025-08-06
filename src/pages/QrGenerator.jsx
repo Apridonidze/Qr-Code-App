@@ -1,48 +1,50 @@
-import QRCode from "react-qr-code";
 import GenerateInput from "../components/GenerateInput";
-import Download from "../components/Download";
+import Download from "../components/Download"; //components
 
-import { useState,useRef } from "react";
+import QRCode from "react-qr-code"; //package
+
+
+import { useState,useRef } from "react"; //react hooks
 
 const QrComp = ( ) => {
     
 
-  const [input,setInput] = useState('')
-  const [inputErr, setInputErr] = useState('')
-  const [qrValue, setQrValue] = useState('')
-  const imgRef = useRef(null)
+  const [input,setInput] = useState('') //user input
+  const [inputErr, setInputErr] = useState('') // input error text
+  const [qrValue, setQrValue] = useState('') // value for QRCode 
+  const imgRef = useRef(null) //ref for image to download it easily
 
 
 
   const handleSubmit = (e) => {
-    e.preventDefault()
+    e.preventDefault() //prevents rendering on function mount
 
 
     if(input.trim('') === '' || null || undefined){
 
-      setInputErr('Empty Input...')  
-      setInput('')
-
-    }
+      setInputErr('Empty Input...');
+      setInput('');
+    }; //returns inputError if input is empty || null || undefined 
         
     
     
     if(input.startsWith('https://') == true || input.startsWith('http://') == true || input.startsWith('www.https://') == true  || input.startsWith('www.http://') == true ){
         
-        const filteredInput = input.replace(/\s/g , '')
-        setQrValue(filteredInput)
+        const filteredInput = input.replace(/\s/g , '');
+        setQrValue(filteredInput);
       
-        setInputErr('')
-        setInput('')
+        setInputErr('');
+        setInput('');
+
+        //checks if input starts with http(s) || www.http(s) to prevent user from inserting anything except link  
 
     }else {
             
-        setInputErr('Input Should Be Url...')
-    
-    }
+        setInputErr('Input Should Be Url...') //returns input error if user does not insert valid input
+    };
 
   
-  }
+  };
 
 
     return(
@@ -54,7 +56,7 @@ const QrComp = ( ) => {
             <Download imgRef={imgRef} />
         </div>
     );
-};
+}; //renders Inputs, QrCode , Download components
 
 
-export default QrComp
+export default QrComp;
