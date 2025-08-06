@@ -1,6 +1,6 @@
-import Input from "./components/Input";
-import QrComp from "./components/QRComp";
-import QRImageReader from "./components/QRImageReader";
+import Input from "./components/GenerateInput";
+import QrGenerator from "./pages/QrGenerator";
+import QrReader from "./pages/QrReader";
 
 import { saveSvgAsPng } from 'save-svg-as-png';
 
@@ -54,13 +54,12 @@ const App = () => {
 
   return(
     <div className="app-container">
-      <Input setInput={setInput} input={input} handleSubmit={handleSubmit}/>
-      <QrComp qrValue={qrValue} imgRef={imgRef} />
+      <QrGenerator qrValue={qrValue} imgRef={imgRef} />
 
-      <button onClick={downloadImg}>Download</button>
+      {/* <button onClick={downloadImg}>Download</button>*/}
 
 
-      <QRImageReader />
+      <QrReader />
 
 
     </div>

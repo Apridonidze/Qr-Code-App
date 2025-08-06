@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import QrcodeDecoder from 'qrcode-decoder';
 import img from '../assets/img.png'
 
-function QRImageReader() {
+function QrReader() {
 
   useEffect(() => {
 
@@ -21,4 +21,4 @@ function QRImageReader() {
   );
 }
 
-export default QRImageReader;
+export default QrReader;

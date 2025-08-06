@@ -1,8 +1,8 @@
-const Input = ( { handleSubmit, setInput, input } ) => {
+const GenerateInput = ( { handleSubmit, setInput, input } ) => {
     return(
 
 
-        <div className="input-container">
+        <div className="generate-input-container">
 
             <form  onSubmit={handleSubmit}>
 
@@ -18,4 +18,4 @@ const Input = ( { handleSubmit, setInput, input } ) => {
 };
 
 
-export default Input;
+export default GenerateInput;
