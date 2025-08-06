@@ -1,9 +1,10 @@
-import { QRCodeSVG } from "qrcode.react";
+import QRCode from "react-qr-code";
 
-const QrComp = () => {
+const QrComp = ( { qrValue,imgRef } ) => {
+
     return(
         <div className="qr-container">
-            <QRCodeSVG value='empty ' />
+            <QRCode value={qrValue} ref={imgRef} />
         </div>
     );
 };

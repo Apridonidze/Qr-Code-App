@@ -11,10 +11,15 @@
   },
   "dependencies": {
     "bootstrap": "^5.3.7",
+    "dotenv": "^17.2.1",
     "env": "^0.0.2",
     "qrcode.react": "^4.2.0",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "react-qr-code": "^2.0.18",
+    "react-svg-to-image": "^3.0.0",
+    "save-svg-as-png": "^1.4.17",
+    "svg-to-img": "^2.0.9"
   },
   "devDependencies": {
     "@eslint/js": "^9.30.1",
