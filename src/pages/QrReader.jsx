@@ -34,7 +34,7 @@ function QrReader() {
 
 
   return (
-    <div className="qr-reader-container">
+    <div className="qr-reader-container container d d-flex flex-column m-2 p-2 w-40 border border-1 rounded-4 justify-content-top">
       <ReaderInput imgPath={imgPath} HandleImageChange={HandleImageChange} />
       <ReaderOutput readerResult={readerResult} err={err} />
     </div>

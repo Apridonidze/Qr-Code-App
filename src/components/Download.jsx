@@ -10,8 +10,8 @@ const Download = ( { imgRef } ) => {
 
   }
     return(
-        <div className="download-container">
-            <button onClick={downloadImg}>Download</button>
+        <div className="download-container d d-flex justify-content-center my-4">
+            <button className='form-control btn btn-lg btn-success mx-3 w-75' onClick={downloadImg}>Download</button>
         </div>
     )
 }

@@ -2,7 +2,7 @@ const ReaderOutput = ( { readerResult, err } ) => {
     return(
         <div className="reader-output-container">
             {readerResult}
-            {err}
+            <span className="text-danger">{err}</span>
         </div>
     )
 }
