@@ -15,20 +15,17 @@ function QrReader() {
   
   const HandleImageChange = async (e) => {
     
-    setImgPath(e.target.files[0])
+
+    setImgPath(e.target.files)
+    console.log(imgPath)
 
     const result = await QrScanner.scanImage(imgPath)
+    .then(result => {console.log(result)})
+    .catch(err => console.log(err || 'no qr'))
+
     setReaderResult(result)
-
-
-    if(!result) {
-      setErr('Error : Please Try Again Or Choose Different File...')
-    }else {
-      setErr('')
-    }
-
-
   }
+
 
   
 

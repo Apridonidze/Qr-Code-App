@@ -6,7 +6,7 @@ import { saveSvgAsPng } from 'save-svg-as-png';
 const Download = ( { imgRef } ) => {
     const downloadImg = ( ) => {
 
-    saveSvgAsPng(imgRef.current , 'qr-code.png', {scale : 12} )
+    saveSvgAsPng(imgRef.current , 'qr-code.png', {scale : 38} )
 
   }
     return(
