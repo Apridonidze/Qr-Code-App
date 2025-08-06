@@ -4,14 +4,13 @@ const GenerateInput = ( { handleSubmit, setInput, input, inputErr } ) => {
 
         <div className="generate-input-container my-2">
 
-            <form  onSubmit={handleSubmit} className="form-control border-0 d d-flex ">
+            <form  onSubmit={handleSubmit} className="form-control border-0 d d-flex-column d-md-flex gap-3 ">
 
-                <input onChange={(e) => setInput(e.target.value)} value={input} id="input" placeholder="Enter Url for QR..." className="form-control form-control-lg" />
-               
-                <input className="form-control w-25 btn btn-success fs-5" type="submit" value="Generate" />
+                <input onChange={(e) => setInput(e.target.value)} value={input} id="input" placeholder="Enter Url for QR..." className="form-control form-control-lg mb-2 w-100" />
+                <input className="btn btn-lg btn-success w-100 h-50" type="submit" value="Generate" />
 
             </form>
-             <label htmlFor="input" className="mx-3 text-danger">{inputErr}</label>
+             <label htmlFor="input" className="mx-3 text-danger fs-4">{inputErr}</label>
 
         </div>
 
