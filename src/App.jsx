@@ -10,7 +10,7 @@ const App = () => {
 
     <h1 className="fs-1">QR Code App.</h1>
 
-      <div className="pages-container container d d-block  d-xl-flex gap-5 justify-content-between mt-5">
+      <div className="pages-container container d d-block  d-xl-flex gap-2 justify-content-between mt-5">
       
         <QrGenerator/>
         <QrReader />
