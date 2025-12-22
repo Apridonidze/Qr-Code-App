@@ -48,7 +48,7 @@ const QrComp = ( ) => {
 
 
     return(
-        <div className="qr-container container d d-flex flex-column m-2 w-40 border border-1 rounded-4 justify-content-center">
+        <div className="qr-container container d d-flex flex-column m-2 w-40 border border-2 rounded-4 justify-content-center border-secondary">
             <GenerateInput setInput={setInput} input={input} inputErr={inputErr} handleSubmit={handleSubmit}/>
         <div className="svg-container container d d-flex align-items-center justify-content-center border border-1 w-auto rounded-3 p-3">
             <QRCode value={qrValue} ref={imgRef} />
