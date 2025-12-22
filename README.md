@@ -111,11 +111,3 @@ npm run build
 ### 2. Preview Build
 
 npm run preview
-
----
-
-
-If you want, I can also:
-- Add **environment variables section**
-- Add **deployment instructions (Vercel / Netlify)**
-- Optimize the README to look **startup-level**
