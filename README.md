@@ -27,7 +27,15 @@ This app provides a fast and simple way to **create and scan QR codes without re
 
 ---
 
-## 🛠️ Tech Stack
+## Screenshots
+
+![Alt text](./src//design/Screenshot%202025-12-22%20113550.png)
+![Alt text](./src//design/Screenshot%202025-12-22%20113601.png)
+![Alt text](./src//design/Screenshot%202025-12-22%20113631.png)
+![Alt text](./src//design/Screenshot%202025-12-22%20113757.png)
+---
+
+## Tech Stack
 
 - **React** – UI development  
 - **Vite** – Fast build tool  
